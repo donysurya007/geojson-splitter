@@ -44,8 +44,9 @@ df = pd.DataFrame(data)
 - `border`: Array koordinat [longitude, latitude]
 
 ## Sumber Data
-[Portal GIS Dukcapil](http://gis.dukcapil.kemendagri.go.id/)
-[Data geojson indonesia dari Bro Parawendy](https://github.com/pararawendy/border-desa-indonesia-geojson)
+
+- [Portal GIS Dukcapil](http://gis.dukcapil.kemendagri.go.id/)
+- [Data geojson indonesia dari Bro Pararawendy](https://github.com/pararawendy/border-desa-indonesia-geojson)
 
 
 
