@@ -1,4 +1,4 @@
-# Peta Border Wilayah Indonesia (GeoJSON)
+# Splitter Peta Border Wilayah Indonesia (GeoJSON)
 
 Kumpulan data batas wilayah administratif Indonesia (83,322 desa) dalam format GeoJSON.
 
