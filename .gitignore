@@ -4,3 +4,6 @@
 /output.zip
 /split_geojson.py
 /__pycache__
+/build
+/dist
+/GeoJSON_Splitter.spec
