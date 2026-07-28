@@ -45,6 +45,7 @@ df = pd.DataFrame(data)
 
 ## Sumber Data
 [Portal GIS Dukcapil](http://gis.dukcapil.kemendagri.go.id/)
+[Data geojson indonesia dari Bro Parawendy](https://github.com/pararawendy/border-desa-indonesia-geojson)
 
 
 
