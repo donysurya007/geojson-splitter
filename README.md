@@ -10,11 +10,23 @@ Sekarang tersedia aplikasi desktop untuk membagi (split) file GeoJSON besar menj
 - Desa/Kelurahan
 
 ### Cara Menggunakan GUI:
-1. Masuk ke folder `dist/`.
-2. Jalankan `GeoJSON_Splitter.exe`.
-3. Pilih file `indonesia_villages_border.geojson` (unzip dulu jika masih .zip).
-4. Pilih level pembagian yang diinginkan.
+1. Jalankan `dist/GeoJSON_Splitter.exe`.
+2. Pilih file `indonesia_villages_border.geojson` (unzip dulu jika masih .zip).
+3. Klik **Load** untuk memproses data.
+4. Gunakan filter untuk memilih wilayah atau biarkan kosong untuk split semua.
 5. Klik **Split**. Hasil akan muncul di folder `output/`.
+
+### Cara Build (.exe) Sendiri:
+Jika ingin melakukan modifikasi pada script `geojson_splitter.py` dan mem-build ulang:
+1. Install PyInstaller:
+   ```bash
+   pip install pyinstaller
+   ```
+2. Jalankan perintah build:
+   ```bash
+   pyinstaller --onefile --noconsole --name "GeoJSON_Splitter" geojson_splitter.py
+   ```
+3. File `.exe` baru akan muncul di folder `dist/`.
 
 ---
 
