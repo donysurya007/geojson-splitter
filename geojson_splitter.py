@@ -1,5 +1,6 @@
 import json
 import os
+import sys
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox
 from collections import defaultdict
@@ -53,7 +54,8 @@ class GeoJSONSplitter:
         frame_out = ttk.LabelFrame(self.root, text="Output")
         frame_out.pack(fill="x", **pad)
         ttk.Label(frame_out, text="Folder:").grid(row=0, column=0, sticky="w")
-        self.output_var = tk.StringVar(value=os.path.join(os.path.dirname(__file__), "output"))
+        app_path = sys.executable if getattr(sys, "frozen", False) else os.path.abspath(__file__)
+        self.output_var = tk.StringVar(value=os.path.join(os.path.dirname(app_path), "output"))
         ttk.Entry(frame_out, textvariable=self.output_var, width=70).grid(row=0, column=1, sticky="we")
         ttk.Button(frame_out, text="Browse...", command=self.browse_output).grid(row=0, column=2, **pad)
         frame_out.columnconfigure(1, weight=1)
