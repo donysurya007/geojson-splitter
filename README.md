@@ -1,6 +1,6 @@
 # Splitter Peta Border Wilayah Indonesia (GeoJSON)
 
-Kumpulan data batas wilayah administratif Indonesia (83,322 desa) dalam format GeoJSON.
+Aplikasi untuk membagi data batas wilayah administratif Indonesia (83,322 desa) dalam format GeoJSON. File data dan `.exe` tidak disertakan di repositori ini.
 
 ## Fitur Baru: GeoJSON Splitter GUI
 Sekarang tersedia aplikasi desktop untuk membagi (split) file GeoJSON besar menjadi file-file kecil berdasarkan:
@@ -10,11 +10,12 @@ Sekarang tersedia aplikasi desktop untuk membagi (split) file GeoJSON besar menj
 - Desa/Kelurahan
 
 ### Cara Menggunakan GUI:
-1. Jalankan `dist/GeoJSON_Splitter.exe`.
-2. Pilih file `indonesia_villages_border.geojson` (unzip dulu jika masih .zip).
-3. Klik **Load** untuk memproses data.
-4. Gunakan filter untuk memilih wilayah atau biarkan kosong untuk split semua.
-5. Klik **Split**. Hasil akan muncul di folder `output/`.
+1. Unduh `indonesia_villages_border.geojson.zip` dari [repositori sumber data](https://github.com/pararawendy/border-desa-indonesia-geojson), lalu unzip.
+2. Jalankan `python geojson_splitter.py` (butuh Python 3 dengan Tkinter), atau build `.exe` sendiri dengan langkah di bawah.
+3. Pilih file `indonesia_villages_border.geojson`.
+4. Klik **Load** untuk memproses data.
+5. Gunakan filter untuk memilih wilayah atau biarkan kosong untuk split semua.
+6. Klik **Split**. Hasil akan muncul di folder `output/`.
 
 ### Cara Build (.exe) Sendiri:
 Jika ingin melakukan modifikasi pada script `geojson_splitter.py` dan mem-build ulang:
@@ -32,7 +33,7 @@ Jika ingin melakukan modifikasi pada script `geojson_splitter.py` dan mem-build 
 
 ## Cara Parsing Manual (Python/Pandas)
 Jika ingin mengolah data utama secara manual:
-1. Unzip `indonesia_villages_border.geojson.zip`
+1. Unduh `indonesia_villages_border.geojson.zip` dari [repositori sumber data](https://github.com/pararawendy/border-desa-indonesia-geojson), lalu unzip.
 2. Gunakan script berikut:
 
 ```python
